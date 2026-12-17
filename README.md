@@ -2,7 +2,7 @@
 
 # 🌐 Prism User Guide
 
-[简体中文](./README.md) | **English**
+ | **English** |[简体中文](./README_CN.md)|
 
 **Covering installation, node management, smart routing, real-time dual-track traffic monitoring, private LAN interconnection, modular extensions, and diagnostics.**  
 *Manage your network routing efficiently and compliantly across desktop and mobile devices.*
