@@ -1,10 +1,3 @@
-已将网页版《Prism 用户使用指南（v0.4.33）》完整转换为适配 GitHub 渲染规范的 README.md。
-重构时做了以下优化：
-• 视觉与结构：添加 GitHub 徽章（Badges）、居中标题区、15 章折叠目录与统一表格排版。
-• UI 还原：将网页里的流程图、实时波形卡片、节点状态列表、提示框分别重构为清晰的 ASCII 架构图、Markdown 表格与 GitHub Alerts（[!NOTE]、[!TIP]、[!WARNING]、[!CAUTION]）。
-• 交互体验：第 13 章常见问题采用 <details> 折叠面板，提升长文档在 GitHub 页面的阅读体验。
-你可以直接点击右上角复制以下内容并保存为 README.md：
-markdown
 <div align="center">
 
 # 🌐 Prism 用户使用指南
